@@ -9,6 +9,17 @@ I'm Emirhan, a data engineer and fourth-year Information Systems Engineering stu
 
 Find me on [LinkedIn](https://www.linkedin.com/in/emirhan-emre-7a103529b), or start with [EHA](https://github.com/aliHimeyda/EHA), whose code is public.
 
+## Tools I work with
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="PostgreSQL, Python, TypeScript, PyTorch, FastAPI, NestJS, React, Next.js, Docker, Git, Firebase and Supabase" src="assets/stack-light.svg" width="100%">
+</picture>
+
+Day to day that means data modelling, migrations and feature engineering. I'm learning pipelines and cloud through the DataTalks.Club Data Engineering Zoomcamp (2027 cohort).
+
 ## Selected work
 
 Most of my work lives in team or private repositories, so each project says what I did and what you can open.
@@ -33,19 +44,27 @@ Built with a team of four, starting at a two-day hackathon. My part turns a hand
 
 SQL scores churn risk and expected customer value from order history, then assigns each customer to a segment in the admin panel. The storefront preview uses sample data. [Open the preview](https://emirhanemre00.github.io/mosso_preview/)
 
+### Live sites
+
+<p>
+  <a href="https://emirhanemre00.github.io/mosso_preview/"><img alt="MOS'SO storefront preview, a women's fashion store" src="assets/preview-mosso.jpg" width="49%"></a>
+  <a href="https://pilavna.com"><img alt="Pilavna digital menu, a restaurant for rice and pasta" src="assets/preview-pilavna.jpg" width="49%"></a>
+</p>
+
 ### More projects
 
 - **AquaCircle** compares water, energy and lifecycle cost for industrial cooling. I built it full stack with FastAPI, SciPy, CoolProp and React, and presented it at a 24-hour ideathon organised with Grundfos. It is an engineering prototype on synthetic data. *Private repository.*
 - **[DevHub](https://github.com/GDG-on-Campus-Sakarya/DevHub)** helps students find projects and teammates. I work on its data rules and database security in Firebase.
 - **[Pilavna](https://pilavna.com)** is a digital menu and admin panel I built for a restaurant with Supabase and JavaScript.
 
-## Tools I work with
+## Activity
 
-- **Data:** PostgreSQL, SQL, data modelling, migrations, feature engineering
-- **Code:** Python, TypeScript, FastAPI, NestJS
-- **Models:** PyTorch, CLIP, SigLIP
-- **Working setup:** Docker, Git, GitHub Actions, Linux
-- **Learning now:** pipelines and cloud, through the DataTalks.Club Data Engineering Zoomcamp (2027 cohort)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Calendar of my GitHub contributions over the last year" src="assets/activity-light.svg" width="100%">
+</picture>
 
 ## Beyond the code
 
