@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/header-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Emirhan Emre. Data engineer. PostgreSQL, data modelling, pipelines." src="assets/header-light.svg" width="100%">
+  <img alt="Emirhan Emre, data engineer. Map of the Geri Kazan database: 97 tables joined by 271 foreign keys, coloured by business area" src="assets/header-light.svg" width="100%">
 </picture>
 
 I'm Emirhan, a data engineer and fourth-year Information Systems Engineering student at Sakarya University, Türkiye. I design relational models, put business rules where the data lives, and build the SQL that turns raw events into numbers people act on.
@@ -17,10 +17,10 @@ Find me on [LinkedIn](https://www.linkedin.com/in/emirhan-emre-7a103529b).
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/schema-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/schema-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/schema-dark.svg">
-  <img alt="97 tables, 271 foreign keys, 573 check constraints, 253 functions, 394 indexes and 18 migrations" src="assets/schema-light.svg" width="100%">
+  <img alt="573 check constraints, 253 functions, 394 indexes and 18 migrations" src="assets/schema-light.svg" width="100%">
 </picture>
 
-A pickup request moves through verification, vehicle assignment, collection and expert inspection, and ends in a reward or a penalty. I lead the data architecture that keeps every step consistent.
+A pickup request moves through verification, vehicle assignment, collection and expert inspection, and ends in a reward or a penalty. I lead the data architecture that keeps every step consistent: the 97 tables and 271 foreign keys mapped at the top of this page.
 
 - **Safe retries:** an idempotency table means a repeated mobile request is processed once.
 - **Reliable events:** changes and their outgoing events are saved together through an outbox table.
@@ -34,10 +34,10 @@ The project was selected for and presented at COP31 in Türkiye. *Private reposi
 **Data architecture and development** · PostgreSQL, SQL, Node.js
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lineage-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/lineage-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lineage-dark.svg">
-  <img alt="Analytics lineage: events to daily_product_stats to product demand; order_lines to sales_lines to margin and profit; customer_stats to customer_segments to campaign targeting" src="assets/lineage-light.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/layers-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/layers-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/layers-dark.svg">
+  <img alt="Three data layers: events, order_lines and orders feed daily_product_stats, sales_lines and customer_stats, which feed product demand, margin and profit, and customer_segments" src="assets/layers-light.svg" width="100%">
 </picture>
 
 A job runs every 15 minutes and rebuilds the last three days, so late events are counted and a rerun never doubles a number. Customers are scored on recency, frequency and spend, then placed in segments such as VIP, loyal, at risk and dormant.
@@ -73,7 +73,14 @@ The store has not launched yet, so it runs on sample data. [Open the storefront 
 
 **Graduation project, model lead** · Python, PyTorch, CLIP, SigLIP
 
-SERA helps visually impaired people check whether their clothes match. I compared four visual backbones on the same 100,000 outfits, then trained the selected setup on 623,680. *Private repository.*
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/split-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/split-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/split-dark.svg">
+  <img alt="998,048 cleaned outfits: 779,600 kept, then split into 623,680 for training, 77,960 for validation and 77,960 for test" src="assets/split-light.svg" width="100%">
+</picture>
+
+SERA helps visually impaired people check whether their clothes match. Our data track prepared the split above. On the model track, I compared four visual backbones on the same 100,000 outfits, then trained the selected setup on all 623,680 training outfits. *Private repository.*
 
 ## More data work
 
@@ -99,7 +106,7 @@ SERA helps visually impaired people check whether their clothes match. I compare
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img alt="Calendar of my GitHub contributions over the last year" src="assets/activity-light.svg" width="100%">
+  <img alt="My GitHub contributions over the last year as a 3D calendar" src="assets/activity-light.svg" width="100%">
 </picture>
 
 ## Community
