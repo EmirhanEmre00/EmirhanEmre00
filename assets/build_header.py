@@ -8,12 +8,12 @@ THEMES = {
     "dark": dict(ink="#F0F6FC", muted="#9198A1", line="#3D444D", accent="#F2A65A", box="#151B23"),
 }
 NAME = "Emirhan Emre"
-TAGLINE = "Data engineer. I turn raw records into decisions."
-COLS = ("raw record", "model and rules", "decision")
+TAGLINE = "Data engineer. PostgreSQL, data modelling, pipelines."
+COLS = ("source", "transform", "serve")
 LANES = [
-    ("Geri Kazan", "waste pickup request", "PostgreSQL schema, workflow", "collect, inspect, reward"),
-    ("SERA", "outfit photo", "embeddings, compatibility", "do these clothes match"),
-    ("MOS'SO", "order history", "SQL scoring, segments", "who is at risk of leaving"),
+    ("Geri Kazan", "field requests", "97 tables, 253 functions", "collect, audit, reward"),
+    ("MOS'SO", "shopper events", "daily rollup, RFM scoring", "segments and churn risk"),
+    ("SERA", "outfit photos", "embeddings, 623,680 outfits", "compatibility score"),
 ]
 
 
@@ -54,7 +54,7 @@ def wide(c):
 
 def narrow(c):
     b = [text(0, 60, NAME, 62, weight=700), text(2, 110, "Data engineer.", 31, "m"),
-         text(2, 150, "I turn raw records into decisions.", 31, "m")]
+         text(2, 150, "PostgreSQL, data modelling, pipelines.", 31, "m")]
     for i, (name, raw, mid, end) in enumerate(LANES):
         y = 226 + i * 216
         b += [text(0, y, name, 31, weight=600), f'<path class="l" d="M10 {y+42}V{y+146}"/>']

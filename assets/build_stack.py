@@ -3,14 +3,14 @@ import base64
 from pathlib import Path
 
 HERE = Path(__file__).parent
-TOOLS = ["PostgreSQL", "Python", "TypeScript", "PyTorch", "FastAPI", "NestJS",
-         "React", "Next.js", "Docker", "Git", "Firebase", "Supabase"]
+TOOLS = ["PostgreSQL", "Python", "Docker", "Git", "GitHub Actions", "Linux",
+         "FastAPI", "NestJS", "TypeScript", "PyTorch", "Supabase", "Firebase"]
 INK = {"light": "#1F2328", "dark": "#F0F6FC"}
 FONT = '-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif'
 
 
 def icon(name, theme):
-    stem = name.replace(".js", "JS")
+    stem = name.replace("GitHub Actions", "GithubActions")
     path = HERE / "icons" / f"{stem}-{theme.title()}.svg"
     if not path.exists():
         path = HERE / "icons" / f"{stem}.svg"
@@ -24,7 +24,7 @@ def build(theme, cols, width, row, size, font):
     for i, name in enumerate(TOOLS):
         x, y = (i % cols + .5) * cell, i // cols * row + 8
         out.append(f'<image x="{x-size/2:g}" y="{y}" width="{size}" height="{size}" href="data:image/svg+xml;base64,{icon(name, theme)}"/>'
-                   f'<text x="{x:g}" y="{y+size+font+8}" font-size="{font}" text-anchor="middle" font-family="{FONT}" fill="{INK[theme]}">{name}</text>')
+                   f'<text x="{x:g}" y="{y+size+font+8}" font-size="{font}" text-anchor="middle" font-family="{FONT}" fill="{INK[theme]}">{name.split()[-1] if cols == 4 else name}</text>')
     return "".join(out) + "</svg>\n"
 
 
