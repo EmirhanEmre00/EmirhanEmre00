@@ -44,18 +44,12 @@ Built with a team of four, starting at a two-day hackathon. My part turns a hand
 
 SQL scores churn risk and expected customer value from order history, then assigns each customer to a segment in the admin panel. The storefront preview uses sample data. [Open the preview](https://emirhanemre00.github.io/mosso_preview/)
 
-### Live sites
-
-<p>
-  <a href="https://emirhanemre00.github.io/mosso_preview/"><img alt="MOS'SO storefront preview, a women's fashion store" src="assets/preview-mosso.jpg" width="49%"></a>
-  <a href="https://pilavna.com"><img alt="Pilavna digital menu, a restaurant for rice and pasta" src="assets/preview-pilavna.jpg" width="49%"></a>
-</p>
+<a href="https://emirhanemre00.github.io/mosso_preview/"><img alt="MOS'SO storefront preview, a women's fashion store" src="assets/preview-mosso.jpg" width="100%"></a>
 
 ### More projects
 
 - **AquaCircle** compares water, energy and lifecycle cost for industrial cooling. I built it full stack with FastAPI, SciPy, CoolProp and React, and presented it at a 24-hour ideathon organised with Grundfos. It is an engineering prototype on synthetic data. *Private repository.*
 - **[DevHub](https://github.com/GDG-on-Campus-Sakarya/DevHub)** helps students find projects and teammates. I work on its data rules and database security in Firebase.
-- **[Pilavna](https://pilavna.com)** is a digital menu and admin panel I built for a restaurant with Supabase and JavaScript.
 
 ## Activity
 
